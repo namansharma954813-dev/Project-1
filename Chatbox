@@ -1,26 +1,4 @@
 
-Navigation Menu
-C-PROJECT-Chatbot
-
-Code
-Issues
-Pull requests
-Commit 57948e5
-jitinsinghsingh923-boop
-jitinsinghsingh923-boop
-authored
-last week
-Verified
-Create  Chatbox in C
-main
-0 parents  commit 
-57948e5
-1 file changed
-Search within code
- 
-‎Chatbox in C‎
-Original file line number	Diff line number	Diff line change
-@@ -0,0 +1,105 @@
 #include <stdio.h>
 #include <string.h>
 #include <ctype.h>
